@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trading Academy for Two</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="brand">📈 <span>Trading Academy</span></div>
+    <div class="who">
+      <label for="profileSel">Learning as</label>
+      <select id="profileSel"></select>
+      <div class="flame" id="headerStreak" title="Current day streak">🔥 0</div>
+    </div>
+  </header>
+
+  <nav>
+    <button data-tab="dashboard" class="active">Dashboard</button>
+    <button data-tab="lessons">Lessons</button>
+    <button data-tab="journal">Journal</button>
+    <button data-tab="settings">Sync & Settings</button>
+  </nav>
+
+  <main>
+    <section id="dashboard" class="tab active"></section>
+    <section id="lessons" class="tab"></section>
+    <section id="lesson" class="tab"></section>
+    <section id="journal" class="tab"></section>
+    <section id="settings" class="tab"></section>
+  </main>
+
+  <footer>Educational only, not investment advice. Trade with money you can afford to lose.</footer>
+
+  <script src="lessons.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
