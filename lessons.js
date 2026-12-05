@@ -6,9 +6,9 @@ window.LESSONS = [
     module: "Foundations",
     title: "How the Indian stock market works",
     minutes: 40,
-    video: { list: "PL3L2PuKnk11Ac2hcJ6cuAlPN21JeZ801Z", title: "Zerodha Varsity – Module 1 (playlist)" },
-    altVideo: null,
-    search: "zerodha varsity introduction to stock markets",
+    video: { id: "SFgQNe7KZIA", title: "Stock Market Explained for Beginners (Hindi) – Varsity Ep. 2" },
+    altVideo: { id: "WPKNJQuOlUw", title: "Why Stock Prices Go Up & Down (Hindi) – Varsity Ep. 6" },
+    search: "zerodha varsity hindi basics of stock market",
     body: `
 <p>A stock market is a place where buyers and sellers agree on prices for small pieces of companies (shares). In India, almost all trading happens on two exchanges: the <b>NSE</b> and the <b>BSE</b>. The regulator, <b>SEBI</b>, writes the rules and protects investors.</p>
 <h4>What you need to trade</h4>
@@ -38,9 +38,9 @@ window.LESSONS = [
     module: "Foundations",
     title: "Protect your capital: position sizing and the 1% rule",
     minutes: 35,
-    video: { id: "tgazikLDq_w", title: "Understanding the 1% Risk Rule in Trading" },
-    altVideo: { id: "CpVjfiecqKg", title: "The 1% Rule That Decides Which Traders Survive" },
-    search: "1 percent risk rule position sizing trading",
+    video: { id: "E38v2oONOpg", title: "6 Trading Principles Every Trader Should Know (Hindi)" },
+    altVideo: null,
+    search: "position sizing 1 percent risk rule hindi",
     body: `
 <p>Most beginners lose money not because their ideas are bad, but because they bet too much on one trade. <b>Position sizing</b> fixes this.</p>
 <h4>The 1% rule</h4>
@@ -63,8 +63,9 @@ Shares = 1,000 ÷ 20 = <b>50 shares</b> (a ₹25,000 position).</p>
     module: "Foundations",
     title: "Risk vs reward: how you can be wrong often and still profit",
     minutes: 30,
-    video: null,
-    search: "risk reward ratio win rate expectancy trading explained",
+    video: { id: "VmOVGTeIrdI", title: "Master Risk Management – The Trade Room (Hindi, 1.4M views)" },
+    altVideo: { id: "s7KApswForA", title: "Risk to Reward Ratio – Pushkar Raj Thakur (Hindi, 1.2M views)" },
+    search: "risk reward ratio trading explained hindi",
     body: `
 <p>The <b>risk-reward ratio (R:R)</b> compares what you can lose with what you aim to gain. Risking ₹500 to make ₹1,000 is <b>1:2</b>.</p>
 <h4>Break-even win rate</h4>
@@ -92,9 +93,9 @@ Shares = 1,000 ÷ 20 = <b>50 shares</b> (a ₹25,000 position).</p>
     module: "Reading charts",
     title: "Candlesticks: reading the battle between buyers and sellers",
     minutes: 45,
-    video: { id: "ONCQSq-lEDY", title: "18 Candlestick Chart Patterns You Must Know" },
-    altVideo: { id: "l7dZZ9pf0mM", title: "Candlestick Pattern Full Course (Hindi)" },
-    search: "candlestick patterns explained beginners",
+    video: { id: "wxksLTaS3YU", title: "How to Read Stock Charts & Candlesticks (Hindi)" },
+    altVideo: { id: "NK3iIKLJH10", title: "Single Candlestick Patterns (Hindi)" },
+    search: "candlestick patterns hindi zerodha varsity",
     body: `
 <p>Each candle shows four prices for one time period: <b>Open, High, Low, Close (OHLC)</b>.</p>
 <ul>
@@ -124,9 +125,9 @@ Shares = 1,000 ÷ 20 = <b>50 shares</b> (a ₹25,000 position).</p>
     module: "Reading charts",
     title: "Support and resistance",
     minutes: 45,
-    video: { id: "nuVv0ZWUfs4", title: "Support and Resistance for Beginners (The Ultimate Guide)" },
-    altVideo: { id: "ebyt2WJdOiU", title: "Support & Resistance for Beginners (Step-by-Step)" },
-    search: "support and resistance trading explained beginners",
+    video: { id: "rdNHVVbN-Yk", title: "How to Find Support & Resistance Levels? (Hindi)" },
+    altVideo: null,
+    search: "support and resistance hindi zerodha varsity",
     body: `
 <ul>
   <li><b>Support:</b> a price zone where falling prices have repeatedly stopped and bounced. Buyers show up there.</li>
@@ -154,9 +155,9 @@ Shares = 1,000 ÷ 20 = <b>50 shares</b> (a ₹25,000 position).</p>
     module: "Reading charts",
     title: "Volume: is the move real?",
     minutes: 30,
-    video: { id: "VHIGpgkCyIw", title: "Volume Analysis Trading Explained in 7 Minutes" },
-    altVideo: null,
-    search: "volume analysis trading explained beginners",
+    video: { id: "IuCIjXMX1Ss", title: "Volume Based Trading – Pushkar Raj Thakur (Hindi, 2.1M views)" },
+    altVideo: { id: "IRBrPbPrKME", title: "Volume Analysis for Beginners – Neeraj Joshi (Hindi, 1.5M views)" },
+    search: "volume analysis trading hindi",
     body: `
 <p><b>Volume</b> is how many shares changed hands in a period. It shows how much conviction is behind a price move.</p>
 <ul>
@@ -178,9 +179,9 @@ Shares = 1,000 ÷ 20 = <b>50 shares</b> (a ₹25,000 position).</p>
     module: "Reading charts",
     title: "Trends and moving averages",
     minutes: 35,
-    video: { id: "gEI8E6Q6cII", title: "Introduction to Moving Averages" },
-    altVideo: { id: "JwAIgJCGHrY", title: "Moving Averages Explained (Hindi)" },
-    search: "moving averages trend explained beginners",
+    video: { id: "NMawjLkuhww", title: "How to Trade with Moving Averages (Hindi)" },
+    altVideo: { id: "SJQ-lKxUEDI", title: "Learn Technical Indicators (Hindi)" },
+    search: "moving averages hindi zerodha varsity",
     body: `
 <ul>
   <li><b>Uptrend:</b> higher highs and higher lows.</li>
@@ -207,9 +208,9 @@ Shares = 1,000 ÷ 20 = <b>50 shares</b> (a ₹25,000 position).</p>
     module: "Strategy",
     title: "Your trading plan and journal",
     minutes: 40,
-    video: { id: "1APcyDafmkY", title: "How To Make Your First Trading Plan Step By Step" },
-    altVideo: { id: "j4NxH86_LX4", title: "How To Create A Stock Trading Journal" },
-    search: "how to create a trading plan and journal",
+    video: { id: "0PEWECxBN2M", title: "What is a Trading Plan? – Booming Bulls (Hindi, 660K views)" },
+    altVideo: { id: "W6IVN0DKEGg", title: "How to Make a Trading Journal – Stock Learners (Hindi)" },
+    search: "trading plan and journal hindi",
     body: `
 <p>A trading plan is a written set of rules you follow <b>before</b> emotions get involved. If it isn't written down, it isn't a plan.</p>
 <h4>Your plan must answer</h4>
@@ -236,9 +237,9 @@ Shares = 1,000 ÷ 20 = <b>50 shares</b> (a ₹25,000 position).</p>
     module: "Strategy",
     title: "Trading psychology",
     minutes: 30,
-    video: { id: "VGq1eQGH6P0", title: "A Beginner's Guide To Trading Psychology" },
-    altVideo: { id: "XIV9d6ZiXQc", title: "Trading Psychology for Beginners: 5 Mistakes to Avoid" },
-    search: "trading psychology beginners",
+    video: { id: "BlqOTQT3V2o", title: "Trading Psychology – Wizard Trader (Hindi, 620K views)" },
+    altVideo: { id: "lYr7pBtCORs", title: "3 Trading Psychology Mistakes – Booming Bulls (Hindi)" },
+    search: "trading psychology hindi",
     body: `
 <h4>The four emotions that empty accounts</h4>
 <ul>
@@ -266,8 +267,9 @@ Shares = 1,000 ÷ 20 = <b>50 shares</b> (a ₹25,000 position).</p>
     module: "Strategy",
     title: "Paper trading and Indian market realities",
     minutes: 35,
-    video: null,
-    search: "paper trading tradingview india beginners",
+    video: { id: "-KT3sXaMFaU", title: "How to Buy & Sell Stocks (Hindi) – Varsity Ep. 5" },
+    altVideo: { id: "mGjzu79_5jA", title: "Time Frames Explained (Hindi)" },
+    search: "paper trading india hindi",
     body: `
 <h4>Paper trade first</h4>
 <p>Use TradingView's <b>Paper Trading</b> account (free). Take at least <b>30 paper trades</b> following your written plan before using real money.</p>
